@@ -48,6 +48,7 @@ Docker image for Scala.
 |v3.8.1-25.0.1_8-jdk-noble|Ubuntu(noble)|eclipse-temurin:25.0.1_8-jdk-noble|3.8.1|
 |v3.8.2-25.0.2_10-jdk-noble|Ubuntu(noble)|eclipse-temurin:25.0.2_10-jdk-noble|3.8.2|
 |v3.8.3-25.0.2_10-jdk-noble|Ubuntu(noble)|eclipse-temurin:25.0.2_10-jdk-noble|3.8.3|
+|v3.8.4-25.0.3_9-jdk-noble|Ubuntu(noble)|eclipse-temurin:25.0.3_9-jdk-noble|3.8.4|
 
 # Usaga
 
