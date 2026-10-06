@@ -1,5 +1,5 @@
-# docker buildx imagetools inspect eclipse-temurin:25.0.4.1_1-jdk-noble
-FROM eclipse-temurin:25.0.4.1_1-jdk-noblee@sha256:f6366ccac38ceae180280ad7012d18a15e8031548a430dc2bae06631d9e88ed0
+# docker buildx imagetools inspect eclipse-temurin:25.0.4.1_1-jdk-resolute
+FROM eclipse-temurin:25.0.4.1_1-jdk-resolute@sha256:17e081f8323d42b077a835963e96df7b5a7747ffa478a9aee2d0cd1ad7da71ed
 
 LABEL org.opencontainers.image.authors="yoshinorin"
 
